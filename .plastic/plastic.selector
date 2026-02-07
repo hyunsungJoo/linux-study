@@ -1,0 +1,4 @@
+repository "linux-study/linux-study@14569623289081@cloud"
+  path "/"
+    br "/main"
+    co "/main"
